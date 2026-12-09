@@ -4,7 +4,7 @@
   <img src="assets/readme/stats.svg" alt="93.3% crash recall, 93.3% precision, 0.992 AUROC, HK$110 of parts, 30 seconds from impact to dispatch" width="100%">
 </p>
 
-<p align="center"><sub>Detector numbers: UMAFall, 625 trials, 5-fold leave-subjects-out, threshold 0.5. Every number describes the model the site runs, trained on UMAFall plus synthetic rider windows. Full table with 95% confidence intervals in <a href="ml/out/results.md">ml/out/results.md</a>. <a href="ml/VALIDITY.md">How we checked</a>.</sub></p>
+<p align="center"><sub>Detector numbers: UMAFall, 625 trials, 5-fold leave-subjects-out, threshold 0.5. Every number describes the model the site runs, trained on UMAFall plus synthetic rider windows. Full table with 95% confidence intervals in <a href="../ml/out/results.md">ml/out/results.md</a>. <a href="../ml/VALIDITY.md">How we checked</a>.</sub></p>
 
 Trained on **UMAFall**[^umafall], a public dataset of simulated falls and daily activities recorded on a phone: 625 trials, 208 falls, 19 people. Every fold holds out whole people, so the model is always scored on someone it has never seen. Each fold trains exactly as the shipped model does, on the training people plus our synthetic rider windows. Confidence intervals are 95% bootstrap.
 
