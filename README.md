@@ -1,10 +1,19 @@
+<h1 align="center">Metrics</h1>
+
+<p align="center"><b>The work-injury event record for Hong Kong delivery riders: a helmet clip and the rider's phone detect a crash, then write a signed record an insurer can pay on.</b></p>
+
+<p align="center">
+  <a href="https://metricsfile.vercel.app">Live demo</a> ·
+  <a href="docs/JUDGES_GUIDE.md">Judges guide</a> ·
+  <a href="docs/briefing-deck.pdf">Briefing deck (PDF)</a> ·
+  <a href="ml/out/results.md">Detector results</a>
+</p>
+
 <p align="center">
   <img src="docs/assets/readme/banner.svg" alt="Metrics: the work-injury event record for delivery riders" width="100%">
 </p>
 
 <p align="center"><i>"Statutory compensation for injuries at work."</i> Hong Kong 2026 Policy Address, para 385</p>
-
-<h3 align="center"><a href="https://metricsfile.vercel.app">Try the live demo at metricsfile.vercel.app</a></h3>
 
 <p align="center">
   <a href="https://github.com/KarinaKKarinaK/imperial-hackathon/actions/workflows/checks.yml"><img alt="checks" src="https://img.shields.io/github/actions/workflow/status/KarinaKKarinaK/imperial-hackathon/checks.yml?branch=main&label=checks&style=flat-square&logo=github"></a>
