@@ -3,7 +3,7 @@
 Metrics is a signed work-injury event record for delivery riders. A phone (and optionally a helmet clip) detects a likely crash, waits 30 seconds for the rider to cancel, then creates a record that dispatch, an insurer and the liable platforms can read. Everything below runs on the live site or from this repository. Nothing needs an account.
 
 Live site: https://metricsfile.vercel.app
-Repository: https://github.com/KarinaKKarinaK/imperial-hackathon
+Repository: https://github.com/KarinaKKarinaK/metrics
 
 ## What is real and what is simulated
 
@@ -68,8 +68,8 @@ The live store holds whatever visitors have created, so counts are small and are
 Detector results with 95% confidence intervals: `ml/out/results.md`. How we checked for leakage and what the numbers do not prove: `ml/VALIDITY.md`. False alarms per hour: `ml/STREAMING.md`.
 
 ```bash
-git clone https://github.com/KarinaKKarinaK/imperial-hackathon
-cd imperial-hackathon/web
+git clone https://github.com/KarinaKKarinaK/metrics
+cd metrics/web
 pnpm install
 pnpm test                 # detector, feature parity with Python, store and privacy rules
 

@@ -16,7 +16,7 @@
 <p align="center"><i>"Statutory compensation for injuries at work."</i> Hong Kong 2026 Policy Address, para 385</p>
 
 <p align="center">
-  <a href="https://github.com/KarinaKKarinaK/imperial-hackathon/actions/workflows/checks.yml"><img alt="checks" src="https://img.shields.io/github/actions/workflow/status/KarinaKKarinaK/imperial-hackathon/checks.yml?branch=main&label=checks&style=flat-square&logo=github"></a>
+  <a href="https://github.com/KarinaKKarinaK/metrics/actions/workflows/checks.yml"><img alt="checks" src="https://img.shields.io/github/actions/workflow/status/KarinaKKarinaK/metrics/checks.yml?branch=main&label=checks&style=flat-square&logo=github"></a>
   <a href="https://metricsfile.vercel.app"><img alt="demo" src="https://img.shields.io/website?url=https%3A%2F%2Fmetricsfile.vercel.app&label=demo&up_message=live&style=flat-square"></a>
   <img alt="tests" src="https://img.shields.io/badge/tests-33%20web%20%2B%20pipeline-6b4cff?style=flat-square">
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-3b82f6?style=flat-square"></a>
