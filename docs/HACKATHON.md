@@ -9,21 +9,21 @@ Metrics was built for the Imperial Global Hackathon Hong Kong and Macau 2026. Th
 <p align="center"><i>"Statutory compensation for injuries at work."</i> Hong Kong 2026 Policy Address, para 385</p>
 
 <p align="center">
-  <b>Imperial Global Hackathon Hong Kong and Macau 2026</b> · University track · Challenge 6, open challenge · Team Metrics
+  <b>Imperial Global Hackathon Hong Kong and Macau 2026</b>, University track, Challenge 6, open challenge, Team Metrics
 </p>
 
 ## For the judges
 
-Five minutes to verify everything yourself: [docs/JUDGES_GUIDE.md](JUDGES_GUIDE.md). How we answered Imperial's feedback on our problem statement: [docs/research/IMPERIAL_FEEDBACK.md](research/IMPERIAL_FEEDBACK.md).
+Five minutes to verify everything yourself: [JUDGES_GUIDE.md](JUDGES_GUIDE.md). How we answered Imperial's feedback on our problem statement: [research/IMPERIAL_FEEDBACK.md](research/IMPERIAL_FEEDBACK.md).
 
 Imperial's suggested workflow is effectively the marking scheme. Here is where each step lives.
 
 | Step | What Imperial asked for | Where it is |
 |---|---|---|
-| 1. Evidence base | Ten or more peer-reviewed sources, scale and burden, the named gap | [Evidence base](BUSINESS.md#evidence-base), [docs/research/EVIDENCE_TABLE.md](research/EVIDENCE_TABLE.md), [docs/research/MARKET_REFRAMING.md](research/MARKET_REFRAMING.md) |
+| 1. Evidence base | Ten or more peer-reviewed sources, scale and burden, the named gap | [Evidence base](BUSINESS.md#evidence-base), [research/EVIDENCE_TABLE.md](research/EVIDENCE_TABLE.md), [research/MARKET_REFRAMING.md](research/MARKET_REFRAMING.md) |
 | 2. Design and build | Research-grade prototype, replicable methods, failure modes | Live site, [ml/](../ml/), [firmware/](../firmware/), [hardware/](../hardware/), [What this does not prove](DETECTOR.md#what-this-does-not-prove) |
 | 3. Validate and stress-test | Real or simulated data, sensitivity, uncertainty, honest limits | Bootstrap CIs, leave-subjects-out folds, a synthetic rider set it never trained on, threshold sweep, [validation/](../validation/) |
-| 4. Translation | Regulatory path, financial model, stakeholders, risk register | [Business model](BUSINESS.md#business-model), [docs/research/INSURANCE_MODEL.md](research/INSURANCE_MODEL.md), [docs/research/GOVERNANCE.md](research/GOVERNANCE.md) |
+| 4. Translation | Regulatory path, financial model, stakeholders, risk register | [Business model](BUSINESS.md#business-model), [research/INSURANCE_MODEL.md](research/INSURANCE_MODEL.md), [research/GOVERNANCE.md](research/GOVERNANCE.md) |
 
 **STEMB convergence.** Engineering builds the detector and the app. Natural sciences builds the helmet clip and the drop rig. Medicine sets the triage bands from head-impact literature. Business designs the parametric trigger and who pays whom. Law maps the record to the proposed regime and the privacy ordinance. Take any one out and the record stops being usable by the people who need it.
 

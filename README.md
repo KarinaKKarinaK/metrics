@@ -63,12 +63,13 @@ pnpm test           # detector, feature parity and store tests
 pnpm build
 
 # detector
-cd ml
+cd ../ml
 pip install -r requirements.txt
 python3 train.py    # writes ml/out, then copy the four JSON files to web/src/lib/ml
 python3 test_pipeline.py
 
-# README charts
+# README charts (from the repo root)
+cd ..
 python3 docs/assets/readme/make_charts.py
 ```
 
