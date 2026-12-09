@@ -50,6 +50,8 @@
 
 <p align="center"><sub>Detector numbers: UMAFall, 625 trials, 5-fold leave-subjects-out, threshold 0.5. Every number describes the model the site runs, trained on UMAFall plus synthetic rider windows. Full table with 95% confidence intervals in <a href="ml/out/results.md">ml/out/results.md</a>. <a href="ml/VALIDITY.md">How we checked</a>.</sub></p>
 
+## What it does
+
 Hong Kong is about to make delivery platforms liable for rider injuries. Nobody records the crash. **Metrics** is the missing record: a HK$110 helmet clip and the rider's own phone detect a crash, wait 30 seconds for the rider to say they are fine, then send location and a likely trauma profile to dispatch. The same event becomes a signed record that names the app active at impact, so an insurer can pay a fixed amount within a day and liability between platforms becomes a lookup, not a court case.
 
 We are the sensor, the trigger and the data standard. We are not the insurer.
