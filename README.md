@@ -47,6 +47,11 @@ Trained on UMAFall (625 trials, 19 people), scored with 5-fold leave-subjects-ou
 
 UMAFall falls are simulated by volunteers, not road crashes. Limits, the self-audit and the twelve variants we tried: [docs/DETECTOR.md](docs/DETECTOR.md).
 
+## Recognition
+
+- Best STEMB Integration Award, Imperial Global Hackathon Hong Kong and Macau 2026
+- Grand Finalist: one of 16 teams out of 200+
+
 ## Tech stack
 
 - **Web and backend:** Next.js 16, React 19, Tailwind 4, MapLibre GL, three.js, Vercel route handlers, Upstash Redis, Node `crypto` Ed25519.
